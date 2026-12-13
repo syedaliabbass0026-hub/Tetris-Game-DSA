@@ -1,26 +1,17 @@
-# ============================================
-# ============================================
-
-with open("README.md", "w", encoding="utf-8") as file:
-    file.write("""
+readme_content = r"""
 <div align="center">
-
-================================================
 
 # 🎮 TETRIS GAME
 
-================================================
+</div>
 
 ### 🚀 A Classic Block Puzzle Game Developed in C++
 
 <img src="https://img.shields.io/badge/Language-C++-blue?style=for-the-badge&logo=cplusplus" />
 <img src="https://img.shields.io/badge/Project-DSA-orange?style=for-the-badge" />
+"""
 
-</div>
-
-""")
-
-print("README.md created successfully!")
+print(readme_content)
 
 ## 📌 About The Project
 
