@@ -1,7 +1,7 @@
 
 
 # ============================================
-#       TETRIS GAME - README GENERATOR
+#                TETRIS GAME
 # ============================================
 
 <div align="center">
