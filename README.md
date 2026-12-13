@@ -4,7 +4,6 @@
 #       TETRIS GAME - README GENERATOR
 # ============================================
 
-readme_content = r"""
 <div align="center">
 
 # 🎮 TETRIS GAME
