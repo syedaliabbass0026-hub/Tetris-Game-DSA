@@ -219,12 +219,6 @@ GitHub branch, making changes, and submitting a Pull Request.
 
 ### 🎮 Keep Playing • Keep Learning • Keep Coding 🚀
 
-**Developed with dedication by the DSA Lab Team**
 
 </div>
 """)
-
-print("========================================")
-print("       README.md CREATED SUCCESSFULLY!")
-print("========================================")
-print("Your professional Tetris README is ready.")
