@@ -223,9 +223,6 @@ GitHub branch, making changes, and submitting a Pull Request.
 </div>
 """
 
-# Create README.md file
-with open("README.md", "w", encoding="utf-8") as file:
-    file.write(readme_content)
 
 print("========================================")
 print("   README.md CREATED SUCCESSFULLY!")
