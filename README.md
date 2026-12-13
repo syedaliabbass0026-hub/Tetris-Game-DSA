@@ -1,20 +1,10 @@
 
-<div align="center">
+<hr>
 
-# 🎮 TETRIS GAME
+<h1 align="center">🎮 TETRIS GAME</h1>
 
-### 🚀 A Classic Block Puzzle Game Developed in C++
+<hr>
 
-![C++](https://img.shields.io/badge/Language-C++-blue?style=for-the-badge&logo=cplusplus)
-![DSA](https://img.shields.io/badge/Project-DSA-orange?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Platform-Windows-green?style=for-the-badge&logo=windows)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
-
-**Think Fast • Place Smart • Clear Lines • Beat Your High Score!**
-
-</div>
-
----
 
 
 ## 📌 About The Project
