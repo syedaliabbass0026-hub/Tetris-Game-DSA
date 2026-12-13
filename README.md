@@ -2,8 +2,6 @@
 #                 TETRIS GAME
 # ============================================
 
-with open("README.md", "w", encoding="utf-8") as file:
-    file.write(r"""
 <div align="center">
 
 <hr>
