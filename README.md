@@ -114,8 +114,7 @@ Tetris-Game-DSA/
 ├── Tetris.cpp
 │
 ├── README.md
-│
-└── .gitignore
+
 ```
 
 
