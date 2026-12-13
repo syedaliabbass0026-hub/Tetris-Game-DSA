@@ -20,7 +20,7 @@
 
 </div>
 
----
+
 
 ## 📌 About The Project
 
@@ -35,7 +35,7 @@ and earn points by clearing those lines.
 Our project demonstrates the practical use of arrays, algorithms,
 object-oriented programming, collision detection, and matrix rotation.
 
----
+
 
 ## ✨ Key Features
 
@@ -52,7 +52,7 @@ object-oriented programming, collision detection, and matrix rotation.
 | 💀 Game Over | Detect when no new piece can be placed. |
 | 🔁 Restart | Start a new game after Game Over. |
 
----
+
 
 ## 🎮 Keyboard Controls
 
@@ -66,7 +66,7 @@ object-oriented programming, collision detection, and matrix rotation.
 | R | Restart Game |
 | X | Exit Game |
 
----
+
 
 ## 🛠️ Technologies Used
 
@@ -79,7 +79,7 @@ object-oriented programming, collision detection, and matrix rotation.
 - 🖥️ **Platform:** Windows Console
 - 🔧 **Libraries:** conio.h, windows.h, iostream, cstdlib
 
----
+
 
 ## 🧠 DSA Concepts Implemented
 
@@ -104,7 +104,7 @@ Our project demonstrates the following concepts:
 7. **Time Complexity:** Analyzes the efficiency of
    important game operations.
 
----
+
 
 ## 🏗️ Project Structure
 
@@ -118,7 +118,7 @@ Tetris-Game-DSA/
 └── .gitignore
 ```
 
----
+
 
 ## ⚙️ Installation & Execution
 
@@ -153,7 +153,7 @@ Tetris.exe
 > such as conio.h and Windows API functions. It is
 > designed for a Windows console environment.
 
----
+
 
 ## 👨‍💻 Our Team
 
@@ -169,7 +169,7 @@ team members:
 | 5 | Fahad Khalid | 25108298 |
 | 6 | Syed Ali Abbas | 25108338 |
 
----
+
 
 ## 🎯 Project Objectives
 
@@ -181,7 +181,7 @@ team members:
 - Improve teamwork and collaborative programming skills.
 - Use GitHub for version control and project collaboration.
 
----
+
 
 ## 🚀 Future Enhancements
 
@@ -194,7 +194,7 @@ We would like to improve the game in the future by adding:
 - 🌍 Cross-platform compatibility.
 - 📊 Leaderboard system.
 
----
+
 
 ## 🤝 Contributions
 
@@ -203,7 +203,7 @@ We welcome contributions and improvements!
 Each team member can contribute by creating a separate
 GitHub branch, making changes, and submitting a Pull Request.
 
----
+
 
 ## 📚 References
 
@@ -211,7 +211,7 @@ GitHub branch, making changes, and submitting a Pull Request.
 - [Microsoft Learn](https://learn.microsoft.com/)
 - SZABIST DSA Lab Course Material and Lecture Notes.
 
----
+
 
 <div align="center">
 
