@@ -196,11 +196,40 @@ We would like to improve the game in the future by adding:
 
 
 ## 🤝 Contributions
+from pathlib import Path
 
-We welcome contributions and improvements!
+# (name, registration number, tasks completed)
+team = [
+    ("Muhammad Shamir", "25108322", "run(), draw() and int main()"),
+    ("Taimoor Javed", "25108323", "input() and reset()"),
+    ("Umair Aziz", "25108340", "clearLines(), rotatePiece() and draw()"),
+    ("Fahad Khalid", "25108298", "valid(), spawnPiece() and lockPiece()"),
+    ("Syed Ali Abbas", "25108338", "Tetris class and setCursor()"),
+]
 
-Each team member can contribute by creating a separate
-GitHub branch, making changes, and submitting a Pull Request.
+# Build the table in Markdown
+table = "| Name | Registration No. | Tasks completed |\n|---|---|---|\n"
+for name, reg, tasks in team:
+    table += f"| {name} | {reg} | {tasks} |\n"
+
+readme = Path("README.md")
+text = readme.read_text(encoding="utf-8")
+
+# Place the table just above the References heading
+lines = text.splitlines(keepends=True)
+for i, line in enumerate(lines):
+    if line.startswith("#") and "References" in line:
+        lines.insert(i, table + "\n")
+        break
+else:
+    lines.append("\n" + table)
+
+if table not in text:  # avoid adding the table twice
+    readme.write_text("".join(lines), encoding="utf-8")
+    print("Contributions added to README.md")
+else:
+    print("Contributions are already in README.md")
+
 
 
 
